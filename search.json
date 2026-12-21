@@ -7,6 +7,13 @@
     "text": "Kas Seattle’is tõesti kogu aeg sajab?\n\n\n\nilm\n\nnäidis\n\n\n\n\nNeli aastat ilmaandmeid näitavad, et vihmalinna maine kehtib ainult pool aastat.\n\n\n\n\n\n\nDec 21, 2026\n\n\n\n\n\nMidagi ei leitud"
   },
   {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Blogist",
+    "section": "",
+    "text": "Siin blogis jagan lugusid, mis tulevad välja andmetest: graafikud, arvud ja see, mida need tegelikult räägivad."
+  },
+  {
     "objectID": "posts/seattle-vihm/index.html",
     "href": "posts/seattle-vihm/index.html",
     "title": "Kas Seattle’is tõesti kogu aeg sajab?",
@@ -26,12 +33,5 @@
     "title": "Kas Seattle’is tõesti kogu aeg sajab?",
     "section": "Kuidas see tehtud on",
     "text": "Kuidas see tehtud on\nAndmed tulevad Vega näidisandmestikust (seattle-weather), mis põhineb USA ilmajaama mõõtmistel. Sajupäevaks lugesin iga päeva, mil sademeid oli üle nulli.\n\n\n\n\n\n\nMärkus\n\n\n\nSee on näidispostitus. Asenda see oma esimese andmelooga."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Blogist",
-    "section": "",
-    "text": "Siin blogis jagan lugusid, mis tulevad välja andmetest: graafikud, arvud ja see, mida need tegelikult räägivad."
   }
 ]
