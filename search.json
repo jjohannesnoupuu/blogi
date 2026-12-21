@@ -1,0 +1,37 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Andmelood",
+    "section": "",
+    "text": "Kas Seattle’is tõesti kogu aeg sajab?\n\n\n\nilm\n\nnäidis\n\n\n\n\nNeli aastat ilmaandmeid näitavad, et vihmalinna maine kehtib ainult pool aastat.\n\n\n\n\n\n\nDec 21, 2026\n\n\n\n\n\nMidagi ei leitud"
+  },
+  {
+    "objectID": "posts/seattle-vihm/index.html",
+    "href": "posts/seattle-vihm/index.html",
+    "title": "Kas Seattle’is tõesti kogu aeg sajab?",
+    "section": "",
+    "text": "Seattle’it peetakse vihmaseks linnaks. Vaatasin nelja aasta (2012–2015) päevaseid ilmaandmeid, et näha, kas see vastab tõele."
+  },
+  {
+    "objectID": "posts/seattle-vihm/index.html#lühidalt",
+    "href": "posts/seattle-vihm/index.html#lühidalt",
+    "title": "Kas Seattle’is tõesti kogu aeg sajab?",
+    "section": "Lühidalt",
+    "text": "Lühidalt\nNeljal aastal sadas Seattle’is 43% päevadest. Rohkem kui pooltel päevadel oli seega kuiv. Aga keskmine peidab suure aastaajalise erinevuse.\n\n\n\n\nPäevade osa, mil sadas vähemalt 0,1 mm (2012–2015). Hõljuta hiirt tulba kohal.\n\n\nNovembrist märtsini sajab umbes kahel päeval kolmest. Juulis sajab aga vaid umbes igal kümnendal päeval."
+  },
+  {
+    "objectID": "posts/seattle-vihm/index.html#kuidas-see-tehtud-on",
+    "href": "posts/seattle-vihm/index.html#kuidas-see-tehtud-on",
+    "title": "Kas Seattle’is tõesti kogu aeg sajab?",
+    "section": "Kuidas see tehtud on",
+    "text": "Kuidas see tehtud on\nAndmed tulevad Vega näidisandmestikust (seattle-weather), mis põhineb USA ilmajaama mõõtmistel. Sajupäevaks lugesin iga päeva, mil sademeid oli üle nulli.\n\n\n\n\n\n\nMärkus\n\n\n\nSee on näidispostitus. Asenda see oma esimese andmelooga."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Blogist",
+    "section": "",
+    "text": "Siin blogis jagan lugusid, mis tulevad välja andmetest: graafikud, arvud ja see, mida need tegelikult räägivad."
+  }
+]

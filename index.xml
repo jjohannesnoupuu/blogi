@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Andmelood</title>
+<link>https://jjohannesnoupuu.github.io/blogi/</link>
+<atom:link href="https://jjohannesnoupuu.github.io/blogi/index.xml" rel="self" type="application/rss+xml"/>
+<description>Huvitavad lood andmetest</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Kas Seattle’is tõesti kogu aeg sajab?</title>
+  <link>https://jjohannesnoupuu.github.io/blogi/posts/seattle-vihm/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Seattle’it peetakse vihmaseks linnaks. Vaatasin nelja aasta (2012–2015) päevaseid ilmaandmeid, et näha, kas see vastab tõele.</p>
+<section id="lühidalt" class="level2">
+<h2 class="anchored" data-anchor-id="lühidalt">Lühidalt</h2>
+<p>Neljal aastal sadas Seattle’is <strong>43%</strong> päevadest. Rohkem kui pooltel päevadel oli seega kuiv. Aga keskmine peidab suure aastaajalise erinevuse.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-5dbbde95ca31d972c287" style="width:100%;height:464px;"></div>
+<script type="application/json" data-for="htmlwidget-5dbbde95ca31d972c287">{"x":{"data":[{"orientation":"v","width":[0.89999999999999991,0.90000000000000013,0.90000000000000036,0.90000000000000036,0.90000000000000036,0.90000000000000036,0.90000000000000036,0.89999999999999947,0.89999999999999858,0.89999999999999858,0.89999999999999858,0.89999999999999858],"base":[0,0,0,0,0,0,0,0,0,0,0,0],"x":[1,2,3,4,5,6,7,8,9,10,11,12],"y":[0.532258064516129,0.64601769911504425,0.58870967741935487,0.49166666666666664,0.27419354838709675,0.30833333333333335,0.088709677419354843,0.17741935483870969,0.29166666666666669,0.49193548387096775,0.59166666666666667,0.65322580645161288],"text":["jaan: 53% päevadest<br>116 mm kuus","veebr: 65% päevadest<br>106 mm kuus","märts: 59% päevadest<br>152 mm kuus","apr: 49% päevadest<br>94 mm kuus","mai: 27% päevadest<br>52 mm kuus","juuni: 31% päevadest<br>33 mm kuus","juuli: 9% päevadest<br>12 mm kuus","aug: 18% päevadest<br>41 mm kuus","sept: 29% päevadest<br>59 mm kuus","okt: 49% päevadest<br>126 mm kuus","nov: 59% päevadest<br>161 mm kuus","dets: 65% päevadest<br>156 mm kuus"],"type":"bar","textposition":"none","marker":{"autocolorscale":false,"color":"rgba(42,111,151,1)","line":{"width":1.8897637795275593,"color":"transparent"}},"showlegend":false,"xaxis":"x","yaxis":"y","hoverinfo":"text","frame":null}],"layout":{"margin":{"t":26.228310502283104,"r":7.3059360730593621,"b":25.570776255707766,"l":43.105022831050235},"font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724},"xaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[0.40000000000000002,12.6],"tickmode":"array","ticktext":["jaan","veebr","märts","apr","mai","juuni","juuli","aug","sept","okt","nov","dets"],"tickvals":[1,2,3,4.0000000000000009,5,6,7.0000000000000009,8,9,10,11,12],"categoryorder":"array","categoryarray":["jaan","veebr","märts","apr","mai","juuni","juuli","aug","sept","okt","nov","dets"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"y","title":{"text":"","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"yaxis":{"domain":[0,1],"automargin":true,"type":"linear","autorange":false,"range":[-0.032661290322580645,0.68588709677419357],"tickmode":"array","ticktext":["0%","20%","40%","60%"],"tickvals":[0,0.20000000000000001,0.40000000000000002,0.60000000000000009],"categoryorder":"array","categoryarray":["0%","20%","40%","60%"],"nticks":null,"ticks":"","tickcolor":null,"ticklen":3.6529680365296811,"tickwidth":0,"showticklabels":true,"tickfont":{"color":"rgba(77,77,77,1)","family":"","size":11.68949771689498},"tickangle":-0,"showline":false,"linecolor":null,"linewidth":0,"showgrid":true,"gridcolor":"rgba(235,235,235,1)","gridwidth":0.66417600664176002,"zeroline":false,"anchor":"x","title":{"text":"Sajupäevade osa","font":{"color":"rgba(0,0,0,1)","family":"","size":14.611872146118724}},"hoverformat":".2f"},"shapes":[{"type":"rect","fillcolor":null,"line":{"color":null,"width":0,"linetype":[]},"yref":"paper","xref":"paper","x0":0,"x1":1,"y0":0,"y1":1}],"showlegend":false,"legend":{"bgcolor":null,"bordercolor":null,"borderwidth":0,"font":{"color":"rgba(0,0,0,1)","family":"","size":11.68949771689498}},"hovermode":"closest","barmode":"relative"},"config":{"doubleClick":"reset","modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false,"displayModeBar":false},"source":"A","attrs":{"28083a6964fb":{"x":{},"y":{},"text":{},"type":"bar"}},"cur_data":"28083a6964fb","visdat":{"28083a6964fb":["function (y) ","x"]},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<p>Päevade osa, mil sadas vähemalt 0,1 mm (2012–2015). Hõljuta hiirt tulba kohal.</p>
+</div>
+</div>
+<p>Novembrist märtsini sajab umbes <strong>kahel päeval kolmest</strong>. Juulis sajab aga vaid umbes igal kümnendal päeval.</p>
+</section>
+<section id="kuidas-see-tehtud-on" class="level2">
+<h2 class="anchored" data-anchor-id="kuidas-see-tehtud-on">Kuidas see tehtud on</h2>
+<p>Andmed tulevad <a href="https://github.com/vega/vega-datasets">Vega näidisandmestikust</a> (<code>seattle-weather</code>), mis põhineb USA ilmajaama mõõtmistel. Sajupäevaks lugesin iga päeva, mil sademeid oli üle nulli.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Märkus
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>See on näidispostitus. Asenda see oma esimese andmelooga.</p>
+</div>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>ilm</category>
+  <category>näidis</category>
+  <guid>https://jjohannesnoupuu.github.io/blogi/posts/seattle-vihm/</guid>
+  <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
