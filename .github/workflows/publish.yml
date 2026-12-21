@@ -1,0 +1,23 @@
+# Avaldab saidi GitHub Pagesis iga kord, kui main harusse midagi lükatakse.
+# R-koodi ei käivitata siin: tulemused on kaustas _freeze, mille teed oma arvutis
+# käsuga `quarto render` ja lükkad koos postitusega üles.
+on:
+  workflow_dispatch:
+  push:
+    branches: main
+
+name: Avalda
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - uses: quarto-dev/quarto-actions/publish@v2
+        with:
+          target: gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

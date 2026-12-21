@@ -1,0 +1,22 @@
+project:
+  type: website
+
+website:
+  title: "Andmelood"
+  site-url: "https://jjohannesnoupuu.github.io/blogi"
+  description: "Huvitavad lood andmetest"
+  navbar:
+    right:
+      - about.qmd
+      - icon: rss
+        href: index.xml
+
+language: _language-et.yml
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+
+execute:
+  freeze: auto

@@ -1,0 +1,5 @@
+---
+title: "Blogist"
+---
+
+Siin blogis jagan lugusid, mis tulevad välja andmetest: graafikud, arvud ja see, mida need tegelikult räägivad.

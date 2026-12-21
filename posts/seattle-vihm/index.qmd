@@ -1,0 +1,60 @@
+---
+title: "Kas Seattle'is tõesti kogu aeg sajab?"
+description: "Neli aastat ilmaandmeid näitavad, et vihmalinna maine kehtib ainult pool aastat."
+date: "2026-12-21"
+categories: [ilm, näidis]
+---
+
+Seattle'it peetakse vihmaseks linnaks. Vaatasin nelja aasta (2012–2015) päevaseid ilmaandmeid, et näha, kas see vastab tõele.
+
+```{r}
+#| echo: false
+#| message: false
+library(dplyr)
+library(ggplot2)
+library(plotly)
+
+ilm <- read.csv("seattle-weather.csv") |>
+  mutate(date = as.Date(date),
+         kuu = as.integer(format(date, "%m")),
+         sadas = precipitation > 0)
+
+osa_sajupaevi <- scales::percent(mean(ilm$sadas), accuracy = 1)
+```
+
+## Lühidalt
+
+Neljal aastal sadas Seattle'is **`r osa_sajupaevi`** päevadest. Rohkem kui pooltel päevadel oli seega kuiv. Aga keskmine peidab suure aastaajalise erinevuse.
+
+```{r}
+#| echo: false
+#| fig-cap: "Päevade osa, mil sadas vähemalt 0,1 mm (2012–2015). Hõljuta hiirt tulba kohal."
+kuud <- c("jaan", "veebr", "märts", "apr", "mai", "juuni",
+          "juuli", "aug", "sept", "okt", "nov", "dets")
+
+kuu <- ilm |>
+  group_by(kuu) |>
+  summarise(sajupaevi = mean(sadas),
+            sademeid = sum(precipitation) / 4) |>   # keskmine aasta kohta
+  mutate(nimi = factor(kuud[kuu], levels = kuud))
+
+p <- ggplot(kuu, aes(nimi, sajupaevi,
+                     text = paste0(nimi, ": ", round(sajupaevi * 100), "% päevadest<br>",
+                                   round(sademeid), " mm kuus"))) +
+  geom_col(fill = "#2a6f97") +
+  scale_y_continuous(labels = scales::percent) +
+  labs(x = NULL, y = "Sajupäevade osa") +
+  theme_minimal()
+
+ggplotly(p, tooltip = "text") |> config(displayModeBar = FALSE)
+```
+
+Novembrist märtsini sajab umbes **kahel päeval kolmest**. Juulis sajab aga vaid umbes igal kümnendal päeval.
+
+## Kuidas see tehtud on
+
+Andmed tulevad [Vega näidisandmestikust](https://github.com/vega/vega-datasets) (`seattle-weather`), mis põhineb USA ilmajaama mõõtmistel. Sajupäevaks lugesin iga päeva, mil sademeid oli üle nulli.
+
+::: {.callout-note}
+See on näidispostitus. Asenda see oma esimese andmelooga.
+:::
