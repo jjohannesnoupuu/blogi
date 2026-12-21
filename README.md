@@ -2,7 +2,17 @@
 
 Quarto veebisait andmelugude jaoks. Postitused on R-is.
 
-## Vaja läheb
+## Brauseris (GitHub Codespaces), ilma midagi paigaldamata
+
+1. Ava https://github.com/jjohannesnoupuu/blogi, vajuta rohelist nuppu **Code**, vali kaart **Codespaces** ja **Create codespace on main**.
+2. Esimene käivitus võtab umbes 5–10 minutit, sest R, Quarto ja paketid paigaldatakse. Edaspidi avaneb see kiiresti.
+3. Avaneb VS Code brauseris. Kui eelistad RStudiot, ava all paneelist **Ports** ja klõpsa rea **RStudio (8787)** juures gloobuseikooni.
+4. Kirjuta postitus (vt allpool „Uus postitus”). Eelvaate jaoks käivita terminalis `quarto preview --port 4200`.
+5. Avaldamiseks: `quarto render`, siis vasakult **Source Control** paneelist commit ja **Sync**, või terminalis `git add . && git commit -m "Uus lugu" && git push`.
+
+Codespaces on tasuta kuni GitHubi kuulimiidini (isiklikul kontol umbes 60 tundi kuus väikese masinaga). Kui oled lõpetanud, peata codespace aadressil https://github.com/codespaces, siis aega ei kulu.
+
+## Oma arvutis: vaja läheb
 
 - [Quarto](https://quarto.org/docs/get-started/)
 - R ja paketid: `install.packages(c("rmarkdown", "dplyr", "ggplot2", "plotly", "scales"))`
